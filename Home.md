@@ -1,1 +1,1 @@
-Welcome to the YouDontSurf wiki!
+you don't surf
